@@ -1,0 +1,8 @@
+node_modules/
+dist/
+build_output.txt
+playwright-report/
+test-results/
+*.png
+.env
+.env.local
